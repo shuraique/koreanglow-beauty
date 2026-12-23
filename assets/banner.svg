@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050d1a"/>
+      <stop offset="100%" stop-color="#0d2544"/>
+    </linearGradient>
+    <pattern id="sgrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e3a5f" stroke-opacity="0.28" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="url(#sbg)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#sgrid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="13.5" fill="none" stroke="#1d3d68" stroke-width="1.5"/>
+  <rect x="0" y="254" width="1200" height="6" rx="3" fill="#818cf8"/>
+  <rect x="64" y="48" width="290" height="26" rx="13" fill="#0d2342" stroke="#818cf8" stroke-opacity="0.55"/>
+  <text x="82" y="65" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#818cf8" letter-spacing="0.8">LIVE E-COMMERCE · 2025</text>
+  <text x="64" y="132" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">KoreanGlow Beauty</text>
+  <text x="64" y="168" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#cbd5e1">koreanglowbeauty.in  ·  Razorpay · Shiprocket · Automated Shipping Labels &amp; Emails</text>
+  <text x="64" y="206" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="12.5" fill="#94a3b8">HTML · CSS · Tailwind CSS · Node.js · Razorpay · Shiprocket · Automated Order Emails</text>
+  <g transform="translate(960,126)">
+    <rect x="-110" y="-58" width="220" height="116" rx="12" fill="#07162a" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" fill="#818cf8">PRODUCTION STATUS</text>
+    <text x="0" y="8" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">LIVE SITE</text>
+    <text x="0" y="34" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10" fill="#94a3b8">Private Backend / Showcase</text>
+  </g>
+</svg>
